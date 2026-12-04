@@ -1,4 +1,4 @@
-Professional portfolio used to house my projects, resume, and contact information for future job inquiries. 
+Professional portfolio used to house my projects, about me, and contact information for future job inquiries. 
 
 The pages include:
 > index.html
